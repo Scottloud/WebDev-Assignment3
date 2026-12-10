@@ -1,0 +1,15 @@
+{
+  "name": "comp3612-assign3",
+  "version": "1.0.0",
+  "description": "COMP 3612 Assignment 3: Node/Express API for paintings, artists and galleries",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
