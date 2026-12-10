@@ -1,16 +1,15 @@
 
 const express = require('express');
-const { paintings, artists, galleries } = require('./scripts/data-provider');
-const createPaintingRouter = require('./scripts/painting-router');
-const createArtistRouter = require('./scripts/artist-router');
-const createGalleryRouter = require('./scripts/gallery-router');
+const paintingRouter = require('./scripts/painting-router');
+const artistRouter = require('./scripts/artist-router');
+const galleryRouter = require('./scripts/gallery-router');
 
 const app = express();
 const port = process.env.PORT || 8080;
 
-app.use('/api', createPaintingRouter(paintings));
-app.use('/api', createArtistRouter(artists));
-app.use('/api', createGalleryRouter(galleries));
+app.use('/api', paintingRouter);
+app.use('/api', artistRouter);
+app.use('/api', galleryRouter);
 
 // Simple landing route so the host's root URL shows something useful.
 app.get('/', (req, res) => {
